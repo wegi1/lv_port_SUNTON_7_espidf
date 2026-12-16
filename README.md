@@ -1,6 +1,13 @@
 
 # ESP-IDF LVGL v9 Port for Sunton 7" Smart Display (ESP32-8048S070)
 
+### ⚡ 1-Click Web Flasher / Szybkie wgrywanie przez przeglądarkę
+
+👉 **[Launch Web Flasher (Chrome / Edge)](https://wegi1.github.io/lv_port_SUNTON_7_espidf/)** — Flash your **ESP32-S3** board directly via USB without compiling!
+
+👉 **[Otwórz Web Flasher (Chrome / Edge)](https://wegi1.github.io/lv_port_SUNTON_7_espidf/)** — Wgraj gotowy firmware na płytkę **ESP32-S3** bezpośrednio przez USB bez kompilacji!
+ 
+
 An ultra-fast, native **ESP-IDF v5.5+** port of the **LVGL v9.5.0** graphics library for the popular, budget-friendly 7-inch Sunton Smart Display (**ESP32-8048S070**). 
 
 This project runs entirely on raw `esp_lcd` drivers with an aggressive **15 MHz Pixel Clock**, pushing hardware capabilities way beyond standard Arduino or PlatformIO abstraction layers.
